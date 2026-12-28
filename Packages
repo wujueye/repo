@@ -1,21 +1,7 @@
-Package: com.wujueye.camerafullscreen
-Version: 1.6.1
-Architecture: iphoneos-arm64
-Maintainer: Muse
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/CameraFullScreen_1.6.1_iphoneos-arm64.deb
-Size: 29992
-MD5sum: 83c557573501c016ce9ec30017664ebb
-SHA1: ccf433df46fa638d7d4251c177ad0288bb657265
-SHA256: 0857d864378afb602328d00e5d288780b1480a0870806e2a97274a51e38a151b
-Section: Tweaks
-Description: 相机全屏预览、打开自动16:9、自动关闭实况、保存自动裁剪全屏（iOS 15-16 无根越狱）
-Author: Muse
-Name: CameraFullScreen
-
 Package: com.wujueye.ccvideobg
-Version: 2.2.0
 Architecture: iphoneos-arm64
+Version: 2.2.0
+Section: Tweaks
 Maintainer: Muse
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Conflicts: com.iosdump.customccbg
@@ -25,14 +11,31 @@ Size: 164698
 MD5sum: 7028fca185142f1d87584dc8970ba00b
 SHA1: e422bcc79ed621a4fbf790a5f6244868a0cc772f
 SHA256: f3b74e64361e93e0d2d487928bb322b7d280f2f6a392922e678528f59c3f889d
-Section: Tweaks
+SHA512: 34cb021cb3bc800a4d983f8e9ca94410b050b430894d5850ad1915dacb24576b62b966eebf168db2399f9823b8ac1342f4b086f5e004d3e6ed7cf05dad929be1
 Description: 控制中心模块图片或视频
-Author: Muse
 Name: CCVideoBG
+Author: Muse
+
+Package: com.wujueye.camerafullscreen
+Architecture: iphoneos-arm64
+Version: 1.6.1
+Section: Tweaks
+Maintainer: Muse
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/CameraFullScreen_1.6.1_iphoneos-arm64.deb
+Size: 29992
+MD5sum: 83c557573501c016ce9ec30017664ebb
+SHA1: ccf433df46fa638d7d4251c177ad0288bb657265
+SHA256: 0857d864378afb602328d00e5d288780b1480a0870806e2a97274a51e38a151b
+SHA512: 1dea787c3ef26249fe28cb92d1f02e3d5759b3b3ac41987e7d521066cce956afa88a49c7bc55fbf8fb147064c632320278239c97d89904dc577e14d19c984b2e
+Description: 相机全屏预览、打开自动16:9、自动关闭实况、保存自动裁剪全屏（iOS 15-16 无根越狱）
+Name: CameraFullScreen
+Author: Muse
 
 Package: com.wujueye.floatback
-Version: 2.5.0
 Architecture: iphoneos-arm64
+Version: 2.5.0
+Section: Tweaks
 Maintainer: Muse
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: debs/FloatBack_2.5.0_iphoneos-arm64.deb
@@ -40,14 +43,15 @@ Size: 43120
 MD5sum: 6284ae926d89dc2fa87348a6767c24b0
 SHA1: 693b22dfdcc7346df6643cef2fcb0264a7758022
 SHA256: 0bfff9e7ebcf5e498a3c86d892fbd20cc9631676a06ecc03913782c2ca656156
-Section: Tweaks
+SHA512: 905f3e6649a70de005b42e802997857957de0e710af4fe4f0d0986e5765531d5ab4aa89dcd59785f7da5f9461ba3539f375ec4ec72fb38eadb9dd680cd90c445
 Description: 圆形悬浮图标，全屏可拖动，左滑返回上一页
-Author: Muse
 Name: 悬浮左滑返回 FloatBack
+Author: Muse
 
 Package: com.wujueye.floatrespring
-Version: 1.1.0
 Architecture: iphoneos-arm64
+Version: 1.1.0
+Section: Tweaks
 Maintainer: Muse
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: debs/FloatRespring_1.1.0_iphoneos-arm64.deb
@@ -55,14 +59,15 @@ Size: 23760
 MD5sum: 2d3ff3feb88526b9357d40de3bb9ab71
 SHA1: d58752d91e1a356937ee5f2fee9b5944513fa4a2
 SHA256: 273ebdbe5cb113dcb98c1d0f0b94cbc8ab9c2e62d0821b007f3e7e329e8019c3
-Section: Tweaks
+SHA512: df0c73c4544da7dd7a4bbc1616623d7bc8d1ba1a3c96c50d73ca19e8a5850cee6698828925dac9c7e126956f0b32595d4a0c65b00edeb11f51bc81612bad4d01
 Description: 主屏幕圆形悬浮按钮，可随意拖动，点击注销
-Author: Muse
 Name: 悬浮注销 FloatRespring
+Author: Muse
 
 Package: com.wujueye.minidock
-Version: 1.7.0
 Architecture: iphoneos-arm64
+Version: 1.7.0
+Section: Tweaks
 Maintainer: 吴爵爷
 Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
 Conflicts: iya.banana.iphoneduoicon, com.82flex.singlevpn
@@ -71,14 +76,15 @@ Size: 134634
 MD5sum: 44740d23c02a8b0a2ab581947d107e82
 SHA1: c7dc3b266e6fbfca613b612a2fecc479f2168e0c
 SHA256: 3bb3eef1883367f5a4ed66f0e6e73a9ae319ffbee06ee715a24a1fa7e36389bc
-Section: Tweaks
+SHA512: b174414b8ae0f51f927e62f05cd7a59ff7a67e8f24257ce83e80747a547fb0b6da290bea281dd34e1990080bd8f333e9340ead10ae2c10461eb26edfb5747605
 Description: 通知悬浮显示：悬浮窗显示 App 与通知角标，可全屏拖动、吸附边框、避开灵动岛
-Author: 吴爵爷
 Name: 通知悬浮显示
+Author: 吴爵爷
 
 Package: com.wujueye.quickautolock
-Version: 1.5.0
 Architecture: iphoneos-arm64
+Version: 1.5.0
+Section: Tweaks
 Maintainer: 吴爵爷
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
 Filename: debs/QuickAutoLock_1.5.0_iphoneos-arm64.deb
@@ -86,8 +92,26 @@ Size: 35522
 MD5sum: f76bda5ed5593a5adbdc6b4e5d1fcd7d
 SHA1: e962aae6f9a188c5723a5775fecc29c88086ca07
 SHA256: 5390e0bbba1c87dfc7914e51ffc0f7bb69606ceb58ed9ff62d2fa876b01e73f8
-Section: Tweaks
+SHA512: 52a8d6c57601e6a951cc7f5f8471c71ea07cb5d1dde4c47f62b3e7f165a477c9f16029364d3cf196249769faa80140ca32399dc6b8980e5844acade5b74e2e67
 Description: 不动10秒自动锁屏，可调10-60秒（系统最短30秒）
-Author: 吴爵爷
 Name: 10秒自动锁屏 QuickAutoLock
+Author: 吴爵爷
+
+Package: com.bvn.niceios.rl
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Section: Tweaks
+Maintainer: BVN
+Installed-Size: 240
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/破解niceios.rl_1.0.0_iphoneos-arm64.deb
+Size: 31804
+MD5sum: 787ea9748520b79a9c1da8d2a661aae3
+SHA1: 010b961e021bb3d24ec39eb3e91d717264706716
+SHA256: 353c60ee70aaa84701ef158310ba5c0e631b43f7bea03f30e8e5b76ff4e4e081
+SHA512: 24d3f14c85e4d218f53ba736967f52b639c43bc63176c5df394542b84afdd2fe5138579db14bbe1fbcf64fa359fd6bea92e64c054bde4def4623b1169af20c66
+Description: Crack Tweak NiceBarX iOS 15-17,NiceAperture,cài đặt Tweak từ http://global.niceios.com/
+Name: NiceIOS Crack (Rootless)
+Author: BVN
+Icon: https://bvnrepo.xyz/icon/tinhchinh.png
 

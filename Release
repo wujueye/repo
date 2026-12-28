@@ -1,8 +1,16 @@
-Origin: 吴爵爷软件源
-Label: 吴爵爷软件源
+Origin: 
+Label: 
 Suite: stable
 Version: 1.0
 Codename: ios
-Architectures: iphoneos-arm64
+Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: 吴爵爷的 iOS 越狱插件源（iOS 15-16 无根越狱）
+Description: 
+Support: https://wujueye.github.io/repo/
+Icon: https://wujueye.github.io/repo/CydiaIcon.png
+MD5Sum:
+ 44113073a7b488b3f43973a08c189fdd  4857 Packages
+ 292a6e68af30dfbebe89ff34f0e89609  2393 Packages.gz
+SHA256:
+ a2bbdfa1e5a99b4076fcd130bb85b0923fa7c60e5bb11bc8283f9b5359569b6c  4857 Packages
+ 0788cd7eefe55bc51fbba325223d0255ee453cd79411271e9bf31626931c8784  2393 Packages.gz
