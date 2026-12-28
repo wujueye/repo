@@ -1,3 +1,22 @@
+Package: com.dao.apptools15
+Architecture: iphoneos-arm64
+Version: 2.9.1+rootless1
+Section: 嗨-付费
+Maintainer: aReo
+Installed-Size: 5322
+Depends: firmware (>=15.0), mobilesubstrate, preferenceloader
+Conflicts: com.flex2areo.apptools15rootless, com.flex2areo.apptools15roothide, com.flex2areo.apptools15, com.dao.apptools15roothide, com.dao.apptools15rootless
+Filename: debs/AppTools15-17_2.9.1_rootless.deb
+Size: 2998630
+MD5sum: 13d23d02bb594d212160c831d87f5ceb
+SHA1: 9f6d4354fd8b322937f13a55a92f5402739207f4
+SHA256: 52c26b3c08b62a1c5ef6079963f993333bb5efb0a75eaa1c7a8b9afe203bad1a
+SHA512: 3ff1a348d15144db6d5bae15a193d665076f2d2a9705301aaa90bd4f66635fb333ad6c458801d0ac7588e876841be19668a20a287f5542491bcf1598d49cffb8
+Description: apptools破解版
+Name: AppTools15-17(Rootless)
+Author: aReo
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/apptools/js.json
+
 Package: com.wujueye.ccvideobg
 Architecture: iphoneos-arm64
 Version: 2.2.0
