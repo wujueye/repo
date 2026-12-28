@@ -131,6 +131,25 @@ Description: 为 iOS 界面注入液态玻璃质感。
 Name: Liquidify
 Author: Charlie Leung
 
+Package: com.axs.ios16dao
+Architecture: iphoneos-arm64
+Version: 5.2.0-244
+Section: 灵动岛
+Maintainer: Axs
+Installed-Size: 704
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist
+Filename: debs/ios16动态岛-arm64.deb
+Size: 87668
+MD5sum: ba6f5f44cccec52158526634ab14cf65
+SHA1: 589a5038d6dcd02a4e5b446c2fe347ad43257791
+SHA256: c85e0fbc9325049bc1d1e2125a1ad44961cb8cf5322196a0bc6329b84506a1d3
+SHA512: 792f3bb80d2a59cf3d66aa35d3a3838703966226b25b95b5eeb453db41836140df37b8b1520fafd47a9943153ce7c9958efc5b786b4ed0f74524a7ca5efb4c9a
+Description: 破解动态岛
+Name: ios16~17动态岛
+Author: Axs
+Icon: https://axs66.github.io/pro/icon/dynamicnotland.png
+SileoDepiction: https://axs66.github.io/pro/sileodepiction/ios16dao/js.json
+
 Package: com.bvn.niceios.rl
 Architecture: iphoneos-arm64
 Version: 1.0.0
