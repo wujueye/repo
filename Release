@@ -1,16 +1,16 @@
-Origin: 吴爵爷的软件源
-Label: 吴爵爷的软件源
+Origin: 吴爵爷
+Label: 吴爵爷
 Suite: stable
 Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: 吴爵爷的软件源
+Description: 吴爵爷
 Support: https://wujueye.github.io/repo/
 Icon: https://wujueye.github.io/repo/CydiaIcon.png
 MD5Sum:
  2f4a44d66f90d7df07157e618b2014ac  8956 Packages
- d96a4ba7d0d726e58a804f46b59057d0  4110 Packages.gz
+ 6981c8643e17274a0450a010b48218e8  4110 Packages.gz
 SHA256:
  8c1394a6b8fec086a0bc87bf68991d8adc296d4128284ac14d303c6da929a67f  8956 Packages
- fc7fa75cf175b63a2419a94d09f1c9e036a03d5d794c9f38c9f6c470eafe1687  4110 Packages.gz
+ 490524d407afac6111e9b4d6a83f3ee60a61f500765882273ce35bf183c3bbff  4110 Packages.gz
