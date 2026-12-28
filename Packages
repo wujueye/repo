@@ -169,6 +169,32 @@ Author: Axs
 Icon: https://axs66.github.io/pro/icon/dynamicnotland.png
 SileoDepiction: https://axs66.github.io/pro/sileodepiction/ios16dao/js.json
 
+Package: com.erik.edgering.rootless
+Architecture: iphoneos-arm64
+Version: 1.2.0+h2l1
+Section: Tweaks
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Installed-Size: 2189
+Provides: com.edgering.tweak
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
+Conflicts: com.edgering.tweak, com.erik.edgering.r-o-o-t-l-e-s-s-, com.erik.edgering.rootful
+Replaces: com.edgering.tweak
+Filename: debs/来电流光_1.2.0_h2l1_iphoneos-arm64.deb
+Size: 953524
+MD5sum: 3ad9a75dd3ff65bc60edaf7f3811eb49
+SHA1: 98b80a6cb74d6bfff4ef9ab91e537b9bb4f92f89
+SHA256: c293eb9ebb35a5f42a0b857fd16207fdcea441042d2b9b25f2d638246d446eaa
+SHA512: e1642dfbb6ec08e5ef672eaac56d991cef267ce2e840e3cecfb09ce45fb1089b1639261dc72d8d87676e3b6b8b3af249d4281381a6ed50c9c677bbde74c3df58
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=edgeringDp
+Description: 破解版
+Tag: purpose::extension
+Author: Erik <angelwenky@gmail.com>
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=edgeringDp
+Dev: angelerik
+Icon: file:///var/jb/Library/PreferenceBundles/EdgeRingPrefs.bundle/Icon@3x.png
+Name: 来电流光
+Sponsor: thebigboss.org <http://thebigboss.org>
+
 Package: com.bvn.niceios.rl
 Architecture: iphoneos-arm64
 Version: 1.0.0
