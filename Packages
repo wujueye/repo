@@ -19,31 +19,6 @@ Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/apptools/js.j
 
 Package: com.wujueye.ccvideobg
 Architecture: iphoneos-arm64
-Version: 2.2.2
-Section: Tweaks
-Maintainer: 吴爵爷
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Conflicts: com.iosdump.customccbg
-Replaces: com.iosdump.customccbg
-Filename: debs/CCVideoBG_2.2.2_iphoneos-arm64.deb
-Size: 162152
-MD5sum: e32d5a670c5ca8cd09fbb9149ff9069e
-SHA1: 9ff7ed6f452d5450ac16fb79152b37a857075d11
-SHA256: aa0d43cf6575c09b543d09a4b50ea454c807cd295c04df636005091cdfd687ff
-SHA512: fd194898f82d9cdc7542caa054f83da092c751fe21aa85e390299a0060f597ccd7becdce7d439c7c0f4ffa9d94f5ab5d875c367f308778e3025681b19406208e
-Description: 控制中心模块图片或视频
- 给控制中心各模块和背景换上自己的图片或视频：亮度、音量、连接、方向锁定、屏幕镜像、屏幕录制、播放控制及「更多选项」里的 8 个第三方模块，加上自研「控制中心背景」，各自开关、单独透明度、从文件选择、选择图片或视频、清除；无自定义媒体时不显示恢复原样，选后实时生效、无需注销。
- .
- 更新日志 2.2.2：
- - 新增「关于」独立页面，软件源可点击跳转浏览器
- - 2.2.0 正式版关闭诊断日志；2.1.0 新增「播放控制」模块；2.0.0 控制中心背景自研重做
- .
- 兼容：仅 iPhone 14 Pro Max / iOS 16.0.2 / Dopamine 无根实测；理论 iOS 15–16 无根 arm64e，iOS 17+ 未测、有根不支持。
-Name: CCVideoBG
-Author: 吴爵爷
-
-Package: com.wujueye.ccvideobg
-Architecture: iphoneos-arm64
 Version: 2.2.3
 Section: Tweaks
 Maintainer: 吴爵爷
