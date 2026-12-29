@@ -129,19 +129,17 @@ Author: 吴爵爷
 
 Package: com.wujueye.quickautolock
 Architecture: iphoneos-arm64
-Version: 1.5.1
+Version: 1.6.0
 Section: Tweaks
 Maintainer: 吴爵爷
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/QuickAutoLock_1.5.1_iphoneos-arm64.deb
-Size: 35728
-MD5sum: 76835bf445e49f211947f00e8e2597cb
-SHA1: cddd7f102dbcbe837f142c52fb8410c70019a583
-SHA256: 5bdf6b6967ad2c1e797ede5c7c86d7ab073a9de5bf89e811f13458096b41748f
-SHA512: 7d67536a4de38db8bfb458271ba33fca0d6108da414af49b2f2b3c66e87eee82e99f813d9b8459b0da7a43637382bd1f281257737adee70924dd327117e14d87
-Description: 不动 10 秒自动锁屏，突破系统最短 30 秒
- 时间可调 10–60 秒，触摸、按键、切 App 重新计时；看视频和通话时自动暂停。灵动岛旁圆圈倒计时，锁屏前平滑变暗。
- 兼容 iOS 15–16 无根越狱（iOS 16.0.2 实测）。
+Filename: debs/QuickAutoLock_1.6.0_iphoneos-arm64.deb
+Size: 42916
+MD5sum: 0c4537b751c222c608d81a48bf957f2c
+SHA1: cb476bbba67c278d4dd679463bab1c4445b1f613
+SHA256: b097d5219f159be35fd4ec06ab5909c06f123d51f7d9086356267f4774a51c6c
+SHA512: 046b235782a7405ba596dbc0f10ceddd6b04656d1f5b7cb5a260e3e267575f7600bc1aee6249a6c831467fe0047a2abd731a60bb12d9f253437bbb8e0b092bb2
+Description: 不动10秒自动锁屏（10-60秒），灵动岛倒计时、锁屏前变暗、整点报时、通话不锁屏
 Name: 10秒自动锁屏 QuickAutoLock
 Author: 吴爵爷
 
