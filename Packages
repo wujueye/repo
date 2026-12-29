@@ -181,6 +181,28 @@ Author: Axs
 Icon: https://axs66.github.io/pro/icon/dynamicnotland.png
 SileoDepiction: https://axs66.github.io/pro/sileodepiction/ios16dao/js.json
 
+Package: xyz.cypwn.swipedeck
+Architecture: iphoneos-arm64
+Version: 0.7.0-43k
+Section: Tweaks
+Maintainer: CyPwn
+Provides: com.zooah.swipedeck
+Depends: firmware (>= 15.0), preferenceloader
+Conflicts: com.zooah.swipedeck
+Replaces: com.zooah.swipedeck
+Filename: debs/xyz.cypwn.swipedeck_0.7.0-43k_iphoneos-arm64.deb
+Size: 4305544
+MD5sum: b7605bbc8156324eb3c5701a7a33992f
+SHA1: 42a2944f01cbbb6e7b9b7335f8fb8ed4b79c8da4
+SHA256: 0976020420cd489e4a406b68b37ad046ab1f6ab7e9e0a7cf4f3f640f408ed62c
+SHA512: eb2dd072898aab2b6304cd5111efb11119f5e8fd4af31bbe2bef8d2800d7c5c300cf5a268d7d5f2407fbdbe2aedce630a60f157b55fedcf4bca9935bd2aa60f2
+Description: 快捷助手破解版
+Depiction: https://repo.cypwn.xyz/depiction/3790
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3790
+Icon: https://repo.cypwn.xyz/packages/SwipeDeck-Rootless/icon.png
+Name: 快捷助手
+Author: zooah212
+
 Package: com.erik.edgering.rootless
 Architecture: iphoneos-arm64
 Version: 1.2.0+h2l1
