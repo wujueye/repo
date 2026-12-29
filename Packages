@@ -129,20 +129,20 @@ Author: 吴爵爷
 
 Package: com.wujueye.quickautolock
 Architecture: iphoneos-arm64
-Version: 1.6.2
+Version: 1.6.3
 Section: Tweaks
 Maintainer: 吴爵爷
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/QuickAutoLock_1.6.2_iphoneos-arm64.deb
-Size: 43306
-MD5sum: 92293da7fc27007648259c04ee52e3a7
-SHA1: 9a923192db51fa244fb54fbb4930af2555341216
-SHA256: 9e48baac54c9982d9974282f1e9c10b5aaad18baee9d7d3142ebe9ac8e8ee145
-SHA512: d89af26d94e6947bfae10989215ade4559a91cc025425dbb1e08c8cc0b61d7cacbcd7e9f14804e4a0b17fb072df69aa2307711c7c7e51556ab3f6ecc3abea96a
+Filename: debs/QuickAutoLock_1.6.3_iphoneos-arm64.deb
+Size: 43296
+MD5sum: 31dcd260a944a08c3587250c7e4d9d7d
+SHA1: cff95042256487a8e1048a859f01a0a2410bf362
+SHA256: b1de79c20f5d8eb51177e1ab4557dac4b456acf8a28425fb162d81ed429c41fd
+SHA512: f50ea33516ccb3135a89360a01f08b5366c2d9a8f4065d399cfe82976edd54daec43566e539c041f4fb0b8d6abb353b4959de87a9cf7ca4b9360af4073adbbb4
 Description: 不动10秒自动锁屏，突破系统最短30秒
  时间可调10-60秒，触摸、按键、切App重新计时；灵动岛旁圆圈倒计时，锁屏前平滑变暗。
  .
- 更新日志 1.6.2：
+ 更新日志 1.6.3：
  - 新增悬浮窗颜色：自适应、固定色、炫彩灯、呼吸灯、黑白双煞
  - 新增整点报时（真Siri女声），锁屏也有效
  - 新增音量键长按/双击报时，可分别设置或取消
