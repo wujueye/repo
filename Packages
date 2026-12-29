@@ -106,23 +106,6 @@ Author: Playboy
 
 Package: com.wujueye.minidock
 Architecture: iphoneos-arm64
-Version: 1.7.0
-Section: Tweaks
-Maintainer: 吴爵爷
-Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
-Conflicts: iya.banana.iphoneduoicon, com.82flex.singlevpn
-Filename: debs/MiniDock_1.7.0_iphoneos-arm64.deb
-Size: 134634
-MD5sum: 44740d23c02a8b0a2ab581947d107e82
-SHA1: c7dc3b266e6fbfca613b612a2fecc479f2168e0c
-SHA256: 3bb3eef1883367f5a4ed66f0e6e73a9ae319ffbee06ee715a24a1fa7e36389bc
-SHA512: b174414b8ae0f51f927e62f05cd7a59ff7a67e8f24257ce83e80747a547fb0b6da290bea281dd34e1990080bd8f333e9340ead10ae2c10461eb26edfb5747605
-Description: 通知悬浮显示：悬浮窗显示 App 与通知角标，可全屏拖动、吸附边框、避开灵动岛
-Name: 通知悬浮显示
-Author: 吴爵爷
-
-Package: com.wujueye.minidock
-Architecture: iphoneos-arm64
 Version: 1.7.1
 Section: Tweaks
 Maintainer: 吴爵爷
@@ -138,22 +121,6 @@ Description: 悬浮窗显示常用 App 与通知角标，有角标才亮跑马�
  最多自选 12 个 App，可全屏拖动、四边吸附、避开灵动岛；角标、灯效、玻璃材质与大小位置均可调。
  兼容 iOS 15–16 无根越狱（iOS 16.0.2 实测）。
 Name: 通知悬浮显示
-Author: 吴爵爷
-
-Package: com.wujueye.quickautolock
-Architecture: iphoneos-arm64
-Version: 1.5.0
-Section: Tweaks
-Maintainer: 吴爵爷
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/QuickAutoLock_1.5.0_iphoneos-arm64.deb
-Size: 35522
-MD5sum: f76bda5ed5593a5adbdc6b4e5d1fcd7d
-SHA1: e962aae6f9a188c5723a5775fecc29c88086ca07
-SHA256: 5390e0bbba1c87dfc7914e51ffc0f7bb69606ceb58ed9ff62d2fa876b01e73f8
-SHA512: 52a8d6c57601e6a951cc7f5f8471c71ea07cb5d1dde4c47f62b3e7f165a477c9f16029364d3cf196249769faa80140ca32399dc6b8980e5844acade5b74e2e67
-Description: 不动10秒自动锁屏，可调10-60秒（系统最短30秒）
-Name: 10秒自动锁屏 QuickAutoLock
 Author: 吴爵爷
 
 Package: com.wujueye.quickautolock
