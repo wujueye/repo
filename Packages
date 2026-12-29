@@ -67,28 +67,6 @@ Author: 吴爵爷
 
 Package: com.wujueye.floatback
 Architecture: iphoneos-arm64
-Version: 2.5.2
-Section: Tweaks
-Maintainer: 吴爵爷
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/FloatBack_2.5.2_iphoneos-arm64.deb
-Size: 45070
-MD5sum: aabc739c8333d7446193f7915fa0e8c0
-SHA1: 3f7f634c7a2ec20acc5e9f07ab1d43364a2444c9
-SHA256: 83a9e4715ce5702fd5b7e79c2a4418b05f31468aaae08bbcdfadfddc384c8779
-SHA512: 427866753596ec49b7a97e61a14ddac76c1ba341af37044d756a9b62bf0f52947b8cea1f4ed991d6cc4c4caa030a9a21ad948f39f3c6891f1f3ead569d22b527
-Description: 圆形悬浮图标，全屏可拖动，左滑返回上一页
- 点按/左滑/右滑返回，长按回桌面；悬浮窗可自定义图片/视频。
- .
- 更新日志 2.5.2：
- - 新增「关于」独立页面，软件源可点击跳转浏览器
- .
- 兼容 iPhone 14 Pro Max / iOS 16.0.2 / Dopamine 无根越狱实测。
-Name: 悬浮左滑返回 FloatBack
-Author: 吴爵爷
-
-Package: com.wujueye.floatback
-Architecture: iphoneos-arm64
 Version: 2.5.3
 Section: Tweaks
 Maintainer: 吴爵爷
