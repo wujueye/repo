@@ -121,6 +121,25 @@ Description: 通知悬浮显示：悬浮窗显示 App 与通知角标，可全�
 Name: 通知悬浮显示
 Author: 吴爵爷
 
+Package: com.wujueye.minidock
+Architecture: iphoneos-arm64
+Version: 1.7.1
+Section: Tweaks
+Maintainer: 吴爵爷
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: iya.banana.iphoneduoicon, com.82flex.singlevpn
+Filename: debs/MiniDock_1.7.1_iphoneos-arm64.deb
+Size: 134790
+MD5sum: a997f6398e9f61e912fb294e7cc03226
+SHA1: 3e7aa36515b5c28dc1f3764f127d0251230f788c
+SHA256: f29b09894eba342cba0b873e262ccc6dd1ae79c96a270e038d2751936890a8c1
+SHA512: c6d381e20aff1c3035e20a0b61665e28fa08ec798479f463d0652c3a862ffcf7f61593d87193e1bc1326a391fd6534fa8885c98492f98c8cdedfe5f40768d674
+Description: 悬浮窗显示常用 App 与通知角标，有角标才亮跑马灯
+ 最多自选 12 个 App，可全屏拖动、四边吸附、避开灵动岛；角标、灯效、玻璃材质与大小位置均可调。
+ 兼容 iOS 15–16 无根越狱（iOS 16.0.2 实测）。
+Name: 通知悬浮显示
+Author: 吴爵爷
+
 Package: com.wujueye.quickautolock
 Architecture: iphoneos-arm64
 Version: 1.5.0
@@ -134,6 +153,24 @@ SHA1: e962aae6f9a188c5723a5775fecc29c88086ca07
 SHA256: 5390e0bbba1c87dfc7914e51ffc0f7bb69606ceb58ed9ff62d2fa876b01e73f8
 SHA512: 52a8d6c57601e6a951cc7f5f8471c71ea07cb5d1dde4c47f62b3e7f165a477c9f16029364d3cf196249769faa80140ca32399dc6b8980e5844acade5b74e2e67
 Description: 不动10秒自动锁屏，可调10-60秒（系统最短30秒）
+Name: 10秒自动锁屏 QuickAutoLock
+Author: 吴爵爷
+
+Package: com.wujueye.quickautolock
+Architecture: iphoneos-arm64
+Version: 1.5.1
+Section: Tweaks
+Maintainer: 吴爵爷
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/QuickAutoLock_1.5.1_iphoneos-arm64.deb
+Size: 35728
+MD5sum: 76835bf445e49f211947f00e8e2597cb
+SHA1: cddd7f102dbcbe837f142c52fb8410c70019a583
+SHA256: 5bdf6b6967ad2c1e797ede5c7c86d7ab073a9de5bf89e811f13458096b41748f
+SHA512: 7d67536a4de38db8bfb458271ba33fca0d6108da414af49b2f2b3c66e87eee82e99f813d9b8459b0da7a43637382bd1f281257737adee70924dd327117e14d87
+Description: 不动 10 秒自动锁屏，突破系统最短 30 秒
+ 时间可调 10–60 秒，触摸、按键、切 App 重新计时；看视频和通话时自动暂停。灵动岛旁圆圈倒计时，锁屏前平滑变暗。
+ 兼容 iOS 15–16 无根越狱（iOS 16.0.2 实测）。
 Name: 10秒自动锁屏 QuickAutoLock
 Author: 吴爵爷
 
