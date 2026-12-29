@@ -57,35 +57,39 @@ Author: 吴爵爷
 
 Package: com.wujueye.floatback
 Architecture: iphoneos-arm64
-Version: 2.5.0
+Version: 2.5.1
 Section: Tweaks
-Maintainer: Muse
+Maintainer: 吴爵爷
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/FloatBack_2.5.0_iphoneos-arm64.deb
-Size: 43120
-MD5sum: 6284ae926d89dc2fa87348a6767c24b0
-SHA1: 693b22dfdcc7346df6643cef2fcb0264a7758022
-SHA256: 0bfff9e7ebcf5e498a3c86d892fbd20cc9631676a06ecc03913782c2ca656156
-SHA512: 905f3e6649a70de005b42e802997857957de0e710af4fe4f0d0986e5765531d5ab4aa89dcd59785f7da5f9461ba3539f375ec4ec72fb38eadb9dd680cd90c445
-Description: 圆形悬浮图标，全屏可拖动，左滑返回上一页
+Filename: debs/FloatBack_2.5.1_iphoneos-arm64.deb
+Size: 43306
+MD5sum: 277a9241e5d4f00aa6be1d9cdd6e8718
+SHA1: 8953d48ae09da2aa9b2f95e5a51e1416ca40ee1c
+SHA256: 12d4843a813bc336c28d2a9413c0d62427248cc30751d8031c365e5157131fa6
+SHA512: 9d331a711d2991bcb1e3020367a6c38ea6cb081885e18ad57311dd49098f85d34da57a413a078dc47e95542acb271fd12929b6ca62da514ef3ea0f90b03f2319
+Description: 悬浮按钮点按或左右滑返回上一页，长按回桌面
+ 全屏可拖动并保存位置；悬浮窗可换自定义图片、GIF 或视频，箭头与「返回」文字可单独开关。
+ 兼容 iOS 15–16 无根越狱（iOS 16.0.2 实测）。
 Name: 悬浮左滑返回 FloatBack
-Author: Muse
+Author: 吴爵爷
 
 Package: com.wujueye.floatrespring
 Architecture: iphoneos-arm64
-Version: 1.1.0
+Version: 1.1.1
 Section: Tweaks
-Maintainer: Muse
+Maintainer: 吴爵爷
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
-Filename: debs/FloatRespring_1.1.0_iphoneos-arm64.deb
-Size: 23760
-MD5sum: 2d3ff3feb88526b9357d40de3bb9ab71
-SHA1: d58752d91e1a356937ee5f2fee9b5944513fa4a2
-SHA256: 273ebdbe5cb113dcb98c1d0f0b94cbc8ab9c2e62d0821b007f3e7e329e8019c3
-SHA512: df0c73c4544da7dd7a4bbc1616623d7bc8d1ba1a3c96c50d73ca19e8a5850cee6698828925dac9c7e126956f0b32595d4a0c65b00edeb11f51bc81612bad4d01
-Description: 主屏幕圆形悬浮按钮，可随意拖动，点击注销
+Filename: debs/FloatRespring_1.1.1_iphoneos-arm64.deb
+Size: 23924
+MD5sum: 86706bc41433cc01625c5e121768ddf2
+SHA1: 32940d8b123906cde99da1e99873647ee2def93d
+SHA256: 21ca3f92a099786616c5d959513769a3d963985d709d50f57e6935276d91782d
+SHA512: 242c8b69aa4c6bc661f5b1a867337750bec298270b467e68c18131c4bb987171c6d3f203ab3783241e51ce41c729475a9621769dc0e5216e8819693d2cc03c61
+Description: 圆形悬浮按钮，点一下直接注销
+ 可随意拖动、松手保存位置，注销后保持原位；大小、不透明度、显示范围、二次确认均可调。
+ 兼容 iOS 15–16 无根越狱（iOS 16.0.2 实测）。
 Name: 悬浮注销 FloatRespring
-Author: Muse
+Author: 吴爵爷
 
 Package: playboy.crack.liquidifybypass
 Architecture: iphoneos-arm64
