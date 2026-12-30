@@ -290,6 +290,36 @@ Description: 只做光圈，灵动岛外围常驻描边并跟随岛展开收起�
 Name: 灵动岛光圈 DynamicIslandRing
 Author: 吴爵爷
 
+Package: com.wujueye.dynamicislandring
+Architecture: iphoneos-arm64
+Version: 2.7.23
+Section: Tweaks
+Maintainer: 吴爵爷
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/DynamicIslandRing_2.7.23_iphoneos-arm64.deb
+Size: 88554
+MD5sum: e4214e08f616c127f55201ea1175134d
+SHA1: a9fdae536de0689d3ae8e087d09d65437c6d91f0
+SHA256: 92651cb54fb9fbe9d766d8b7efc163c5be1836c2ad7074b831c768b4b69a689b
+SHA512: e62ddd8d6db74a05d0f18ea0d700a4c22f5b0f0b73b9bfa14c260af92080787d2e92b49d80742eae1525a3bc8cd9797b765c4e3d400e02066d333a8f402ed6b1
+Description: 灵动岛外围常驻光圈，随岛展开收起贴合变幻
+ 灵动岛光圈 DynamicIslandRing 2.7.23，作者：吴爵爷
+ 软件源：https://wujueye.github.io/repo/
+ .
+ 功能：
+ - 光圈样式：炫彩/呼吸灯/固定色/分段彩虹/流光追逐等 10 种，可关
+ - 粒子特效：星尘/雪花/樱花/金币/美元/下雨/闪电/雨滴等
+ - 灵动岛燃烧：经典/蓝色/紫色/鬼火/炫彩/冰焰，可全岛燃烧
+ - 灵动岛冰冻：冰晶凝结/霜冻蔓延/冰棱垂挂/雪雾冰封，可与燃烧叠加
+ - 全屏特效：下雨/雨滴/暴雨/闪电/雪花/樱花/流星雨/气泡
+ - 宽度/不透明度/动画速度可调，改动实时生效，不挡触摸
+ .
+ 本版更新：2.7.23 正式版：修复锁屏光圈不显示，关闭诊断日志，功能不变。
+ .
+ 兼容：iPhone 14 Pro Max / iOS 16.0.2 / Dopamine 无根实测；理论 iOS 15-16 无根带灵动岛机型，未实测。
+Name: 灵动岛光圈 DynamicIslandRing
+Author: 吴爵爷
+
 Package: com.wujueye.floatback
 Architecture: iphoneos-arm64
 Version: 2.5.3
