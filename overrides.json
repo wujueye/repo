@@ -18,5 +18,9 @@
   "theone.theme_0.6.6_motion27.4_iphoneos-arm64.deb": {
     "name": "THE ONE",
     "desc": "主题文件一键补全"
+  },
+  "com.axs.keyboardtools_5.2.0-223_iphoneos-arm64.deb": {
+    "name": "KeyboardTools",
+    "desc": "键盘增强自用修改版，无用请下载原作者版本"
   }
 }
