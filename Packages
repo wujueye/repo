@@ -250,6 +250,22 @@ Author: Axs
 Icon: https://axs66.github.io/pro/icon/dynamicnotland.png
 SileoDepiction: https://axs66.github.io/pro/sileodepiction/ios16dao/js.json
 
+Package: theone.theme
+Architecture: iphoneos-arm64
+Version: 0.6.6+motion27.4
+Section: Tweaks
+Maintainer: Theone
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/theone.theme_0.6.6_motion27.4_iphoneos-arm64.deb
+Size: 110224
+MD5sum: 8015f804ccca47edd11e63cef8a827b0
+SHA1: e3550b35775714a914fff025df826aa611fbd993
+SHA256: 06d865bd7491df19f896f4a4270e5c80da4aeee520c0ea8b20e0f26254d7287c
+SHA512: e7420e557c7ed2976ccc4d02d3a4710bd8575e4cd3769965d773d2aa55b5f766d5336f9f20e9f64953eefe223260d2739cba35487776605498caf24ecb3d7b87
+Description: 主题文件一键补全
+Name: THE ONE
+Author: Theone
+
 Package: xyz.cypwn.swipedeck
 Architecture: iphoneos-arm64
 Version: 0.7.0-43k
