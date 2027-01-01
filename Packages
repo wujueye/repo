@@ -352,25 +352,3 @@ Name: NiceIOS Crack (Rootless)
 Author: BVN
 Icon: https://bvnrepo.xyz/icon/tinhchinh.png
 
-Package: com.wujueye.minidock
-Architecture: iphoneos-arm64
-Version: 1.7.2
-Section: Tweaks
-Maintainer: 吴爵爷
-Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
-Conflicts: iya.banana.iphoneduoicon, com.82flex.singlevpn
-Filename: debs/通知悬浮显示_1.7.2_iphoneos-arm64.deb
-Size: 136766
-MD5sum: 44184de74263043296e716d404c8d949
-SHA1: 75a40552c270b4d0b4992494549df9ec8989639c
-SHA256: b91554e5625f73ae2633c94876dd7a980057ed28bd78cce777baeb7612b2f5b2
-SHA512: 8779f2c4a0bbb06cef11c693da75836ca69c29772cac081112da4e13cb198b024a7020ee77a4afe0beb9802a75453b87cf9c94ec7e0c99c6610c45d8d6883644
-Description: 通知悬浮显示：悬浮窗显示 App 与通知角标，可全屏拖动、吸附边框、避开灵动岛
- .
- 更新日志 1.7.2：
- - 新增「关于」独立页面，软件源可点击跳转浏览器
- .
- 兼容 iOS 15.0 起无根越狱（iPhone 14 Pro Max / iOS 16.0.2 实测；iOS 15.0 测过安装与设置页，悬浮窗实际运行未最终确认）。
-Name: 通知悬浮显示
-Author: 吴爵爷
-
