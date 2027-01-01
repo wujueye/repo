@@ -43,6 +43,33 @@ Description: 控制中心模块图片或视频
 Name: CCVideoBG
 Author: 吴爵爷
 
+Package: com.wujueye.ccvideobg
+Architecture: iphoneos-arm64
+Version: 2.2.4
+Section: Tweaks
+Maintainer: 吴爵爷
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.iosdump.customccbg
+Replaces: com.iosdump.customccbg
+Filename: debs/CCVideoBG_2.2.4_iphoneos-arm64.deb
+Size: 171324
+MD5sum: a1173b8296d33325386d6d16bdf35335
+SHA1: d4ab3eeee4584261b8856d4ccf28b6265f790a85
+SHA256: 50a9ce5652cce15f8bc7ad923b90bcc3d1e879607bf1b64cffcf5214cfc5f4a4
+SHA512: a5744123aa7ed041b359d4ae85c29959157562bd571ca6e6740d44548ed29da7285f659b8a296474d30a81314ae57816dd496bbb3e91965d868b5391ac9f1bbb
+Description: 控制中心模块图片或视频
+ 给控制中心各模块和背景换上自己的图片或视频：亮度、音量、连接、方向锁定、屏幕镜像、屏幕录制、播放控制及「更多选项」里的 8 个第三方模块，加上自研「控制中心背景」，各自开关、单独透明度、从文件选择、选择图片或视频、清除；无自定义媒体时不显示恢复原样，选后实时生效、无需注销。
+ .
+ 更新日志 2.2.4：
+ - 耗电优化：控制中心关闭/熄屏时暂停所有模块视频并停止扫描，打开后自动恢复；设置与选图结果短时缓存减少读文件，视频已在播不再重复启动，功能效果不变
+ - 2.2.3 滑杆改自绘：各模块子页透明度滑杆自绘轨道/填充/滑块/数值/−+胶囊，拖动跟手、−/+每次±0.01带动画，切后台回来动画不丢，其他功能不变
+ - 2.2.2 新增「关于」独立页面，软件源可点击跳转浏览器
+ - 2.2.0 正式版关闭诊断日志；2.1.0 新增「播放控制」模块；2.0.0 控制中心背景自研重做
+ .
+ 兼容：仅 iPhone 14 Pro Max / iOS 16.0.2 / Dopamine 无根实测；理论 iOS 15–16 无根 arm64e，iOS 17+ 未测、有根不支持。
+Name: CCVideoBG
+Author: 吴爵爷
+
 Package: com.wujueye.camerafullscreen
 Architecture: iphoneos-arm64
 Version: 1.6.3
@@ -57,6 +84,31 @@ SHA256: f10bcceba2d05b674e4794cd62c53a0ad53570a3d71823182e35adf6b9982971
 SHA512: 9be391f054cd1272d10867599c0abb05f4a14b34b26f98c9ae9693a869ea1b76c4617d5bb239163efd4c3f188bb1c05e9f3f43b063a098143b22378ec430b9a2
 Description: 相机全屏预览、打开自动16:9、自动关闭实况、保存自动裁剪全屏（iOS 15-16 无根越狱）
  全屏取景框铺满屏幕无黑边/压暗，保存照片自动裁剪全屏（竖屏 1860×4032）。
+ .
+ 更新日志 1.6.3：
+ - 新增「关于」独立页面，软件源可点击跳转浏览器
+ .
+ 兼容 iPhone 14 Pro Max / iOS 16.0.2 / Dopamine 无根实测；iOS 15 已做兼容但未实测。
+Name: CameraFullScreen
+Author: 吴爵爷
+
+Package: com.wujueye.camerafullscreen
+Architecture: iphoneos-arm64
+Version: 1.6.4
+Section: Tweaks
+Maintainer: 吴爵爷
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/CameraFullScreen_1.6.4_iphoneos-arm64.deb
+Size: 31328
+MD5sum: d08a54c588e409bf358ddcc5073042cc
+SHA1: ec6f72ad3560eda1285861144a896c9d8b463e3d
+SHA256: 167f9e616acda1d883e8ef994c6532ac9e8a56ae08f1cb28da1f7f4b871bb9c7
+SHA512: e887f4de24aa7dbd33e1dc135c9f2085d6a9e7d6dd19d048f00aaddf8bc0a29422bd7ad231136321591705fbcfcbb9f85c640da3b78e57d68b6a665cbe0d4ee9
+Description: 相机全屏预览、打开自动16:9、自动关闭实况、保存自动裁剪全屏（iOS 15-16 无根越狱）
+ 全屏取景框铺满屏幕无黑边/压暗，保存照片自动裁剪全屏（竖屏 1860×4032）。
+ .
+ 更新日志 1.6.4：
+ - 耗电优化：设置读取降频、关闭无用状态扫描，功能不变
  .
  更新日志 1.6.3：
  - 新增「关于」独立页面，软件源可点击跳转浏览器
@@ -95,6 +147,37 @@ Description: 灵动岛外围常驻光圈，随岛展开收起贴合变幻
 Name: 灵动岛光圈 DynamicIslandRing
 Author: 吴爵爷
 
+Package: com.wujueye.dynamicislandring
+Architecture: iphoneos-arm64
+Version: 2.7.30
+Section: Tweaks
+Maintainer: 吴爵爷
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/DynamicIslandRing_2.7.30_iphoneos-arm64.deb
+Size: 90446
+MD5sum: f7dbca8ce9e6e4a10a8ad9bec097659d
+SHA1: 032e75dcc8e80e85d767f6949ac78367331e99ec
+SHA256: e80f129c09dd8816a98fbc99a4d6af34348c28629912906752b9cf0c197afa74
+SHA512: 10ec55ed26cb413aae692375ecc6dbca95fda3173af4999f6277e2a4fc3ffe25f092bc4f9446ce3171c2f9c8c9f8f8d65e5ee09873da76171d24b3a9d296d086
+Description: 灵动岛外围常驻光圈，随岛展开收起贴合变幻
+ 灵动岛光圈 DynamicIslandRing 2.7.30，作者：吴爵爷
+ 软件源：https://wujueye.github.io/repo/
+ .
+ 功能：
+ - 光圈样式：炫彩/呼吸灯/固定色/分段彩虹/流光追逐等 10 种，可关
+ - 粒子特效：星尘/雪花/樱花/金币/美元/下雨/闪电/雨滴等
+ - 灵动岛燃烧：经典/蓝色/紫色/鬼火/炫彩/冰焰，可全岛燃烧
+ - 灵动岛冰冻：冰晶凝结/霜冻蔓延/冰棱垂挂/雪雾冰封，可与燃烧叠加
+ - 全屏特效：下雨/雨滴/暴雨/闪电/雪花/樱花/流星雨/气泡
+ - 宽度/不透明度/动画速度可调，改动实时生效，不挡触摸
+ .
+ 本版更新：2.7.30 耗电优化：熄屏/隐藏/关闭时唤醒从每秒60次降到4次，静态样式无特效时降到20次，动态样式与特效仍保持60帧，岛变形立即恢复全速，功能效果不变。
+ - 2.7.29 正式版：性能优化，一前一后追踪动画改合成器驱动，修滑动时卡顿，关闭诊断日志。
+ .
+ 兼容：iPhone 14 Pro Max / iOS 16.0.2 / Dopamine 无根实测；理论 iOS 15-16 无根带灵动岛机型，未实测。
+Name: 灵动岛光圈 DynamicIslandRing
+Author: 吴爵爷
+
 Package: com.wujueye.floatback
 Architecture: iphoneos-arm64
 Version: 2.5.3
@@ -120,6 +203,37 @@ Description: 圆形悬浮图标，全屏可拖动，左滑返回上一页
 Name: 悬浮左滑返回 FloatBack
 Author: 吴爵爷
 
+Package: com.wujueye.floatback
+Architecture: iphoneos-arm64
+Version: 2.5.5
+Section: Tweaks
+Maintainer: 吴爵爷
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/FloatBack_2.5.5_iphoneos-arm64.deb
+Size: 53584
+MD5sum: 876b6de0becd30cb6ef556f3f40ba717
+SHA1: 3b197fffa5e5ea4fbbca30279f185b88c18b53d2
+SHA256: 9648123bd3675dc1a5628fd69812aee3fe397914642f838a6bf6b4f7f5017cc7
+SHA512: 0edd0469e38ee84c0dc6282a973cdb970c6663ccb865c5047e9d492835a009309acd4f3e764dc2b5c38ca93ab96846a1917282c97d4de4996e87342966bf3706
+Description: 圆形悬浮图标，全屏可拖动，左滑返回上一页
+ 点按/左滑/右滑返回，长按回桌面；悬浮窗可自定义图片/视频。
+ .
+ 更新日志 2.5.5：
+ - 优化耗电：App 内不再每 0.5 秒唤醒读设置，悬浮窗隐藏时暂停自定义视频/GIF 图标，显示时恢复；功能不变
+ .
+ 更新日志 2.5.4：
+ - 修复长按返回桌面偶尔失效：上次拖动距离残留会挡住下一次长按
+ .
+ 更新日志 2.5.3：
+ - 设置页滑杆改自绘：拖动跟手、松手落值，−/+ 步进带动画（长按时间每次 0.05 秒，其余每次 1），切后台回来数值同步；功能不变
+ .
+ 更新日志 2.5.2：
+ - 新增「关于」独立页面，软件源可点击跳转浏览器
+ .
+ 兼容 iPhone 14 Pro Max / iOS 16.0.2 / Dopamine 无根越狱实测。
+Name: 悬浮左滑返回 FloatBack
+Author: 吴爵爷
+
 Package: com.wujueye.floatrespring
 Architecture: iphoneos-arm64
 Version: 1.1.3
@@ -134,6 +248,34 @@ SHA256: 977d85fb01abe09d462c6be1cf4b7f9c7bb54c21ea7c32dd54b2856f246d2bdf
 SHA512: 4646c009360121d808c7d248f7db0c6590a01d96906d40e0f372cc520fba9796b5811c9a5af3a9b2868148757b6a430f72a640d55decc82d8cef7c8f70c38449
 Description: 主屏幕圆形悬浮按钮，可随意拖动，点击注销
  圆形悬浮按钮默认仅主屏幕显示（可切换所有界面），全屏随意拖动不贴边，松手保存位置、注销后保持原位；点按直接注销，可开二次确认防误触；按钮大小、不透明度可调，锁屏隐藏。
+ .
+ 更新日志 1.1.3：
+ - 滑杆改自绘：自绘轨道/滑块/数值/−+胶囊，拖动跟手、步进带动画，实时生效
+ .
+ 更新日志 1.1.2：
+ - 新增「关于」独立页面，软件源可点击跳转浏览器
+ .
+ 兼容 iPhone 14 Pro Max / iOS 16.0.2 / Dopamine 无根越狱实测。
+Name: 悬浮注销 FloatRespring
+Author: 吴爵爷
+
+Package: com.wujueye.floatrespring
+Architecture: iphoneos-arm64
+Version: 1.1.4
+Section: Tweaks
+Maintainer: 吴爵爷
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/FloatRespring_1.1.4_iphoneos-arm64.deb
+Size: 34010
+MD5sum: bae04a57512363bff45598dd25ad7b5e
+SHA1: 1f7c5e1a8b5df01503a5f29e48324146c1912049
+SHA256: cce87655fb7e7974547e16627efd1fdcb2fce13871c48a1a80e51635ba8a5a16
+SHA512: a30694a0013f971c65315b64bf5f938c327ed80d3c3daea9ba9680ee55483d0918a03e72ff8408f5fd5df35d7b848468917c7946ac3b146aa8ea2466b3822812
+Description: 主屏幕圆形悬浮按钮，可随意拖动，点击注销
+ 圆形悬浮按钮默认仅主屏幕显示（可切换所有界面），全屏随意拖动不贴边，松手保存位置、注销后保持原位；点按直接注销，可开二次确认防误触；按钮大小、不透明度可调，锁屏隐藏。
+ .
+ 更新日志 1.1.4：
+ - 优化耗电：隐藏时不再重复摆放窗口与查询前台 App，解锁/关控制中心/回主屏幕后立即显示；功能不变
  .
  更新日志 1.1.3：
  - 滑杆改自绘：自绘轨道/滑块/数值/−+胶囊，拖动跟手、步进带动画，实时生效
@@ -184,6 +326,64 @@ Description: 通知悬浮显示：悬浮窗显示 App 与通知角标，可全�
 Name: 通知悬浮显示
 Author: 吴爵爷
 
+Package: com.wujueye.minidock
+Architecture: iphoneos-arm64
+Version: 1.7.8
+Section: Tweaks
+Maintainer: 吴爵爷
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: iya.banana.iphoneduoicon, com.82flex.singlevpn
+Filename: debs/MiniDock_1.7.8_iphoneos-arm64.deb
+Size: 140518
+MD5sum: 78c93c0d631300639f1667bd5ffa2cc1
+SHA1: 3695acd863d083db193bf686549563237fefddf7
+SHA256: a56ed927448dc6b944b9b84593ea7043a87e3156ecfc18b88cce2163f6fec06b
+SHA512: 2764bfa06d281e51d1a04eb12e2844dd6fbf54bf35714da73dd3ef5406e3b5177d6666b4d3f9db5eb54d5c7aca872e99b89d525b05e61e8c0cf6ed22be86465b
+Description: 通知悬浮显示：悬浮窗显示 App 与通知角标，可全屏拖动、吸附边框、避开灵动岛
+ .
+ 更新日志 1.7.8：
+ - 优化耗电：锁屏/控制中心打开时暂停角标刷新与跑马灯动画，解锁后立即刷新；设置与角标查询缓存，功能与效果不变
+ .
+ 更新日志 1.7.3：
+ - 设置页滑杆改自绘滑杆（移植灵动岛光圈已真机确认方案）：拖动跟手、−/+ 步进动画、切后台回前台数值同步，功能不变
+ .
+ 兼容 iOS 15.0 起无根越狱（iPhone 14 Pro Max / iOS 16.0.2 实测；iOS 15.0 测过安装与设置页，悬浮窗实际运行未最终确认）。
+Name: 通知悬浮显示
+Author: 吴爵爷
+
+Package: com.wujueye.quickautolock
+Architecture: iphoneos-arm64
+Version: 1.6.10
+Section: Tweaks
+Maintainer: 吴爵爷
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/QuickAutoLock_1.6.10_iphoneos-arm64.deb
+Size: 50502
+MD5sum: 6244227fa9bd3e760a85be31ba7c8b2c
+SHA1: a31f79070e67eb4a675ea4538c7e21f0d541f3ae
+SHA256: 2bc7fbca2df02d06e5ff828220c350bf80675a0dbb3e7590dabe07540dc122a6
+SHA512: 75c2281e01b275e6dac8d3d8ce733024897c6ec72fc628c3db39637bd6ae29e90bc024f04469695e031d03c473a89e37861ac28e83e8b5b4c518587883eb7d0a
+Description: 不动10秒自动锁屏，突破系统最短30秒
+ 时间可调10-60秒，触摸、按键、切App重新计时；灵动岛旁圆圈倒计时，锁屏前平滑变暗。
+ .
+ 更新日志 1.6.10：
+ - 耗电优化：设置读取、整点报时检查、背景采样降频，悬浮窗不变时不重复刷新，通话检测降频，功能不变
+ .
+ 更新日志 1.6.9：
+ - 设置滑杆改为自绘滑杆：拖动跟手、−/+ 步进带动画，切后台回来动画不失效
+ .
+ 更新日志 1.6.7：
+ - 修复锁屏前变暗时桌面偶发崩溃
+ - 新增悬浮窗颜色：自适应、固定色、炫彩灯、呼吸灯、黑白双煞
+ - 新增整点报时（真Siri女声），锁屏也有效
+ - 新增音量键长按/双击报时，可分别设置或取消
+ - 微信语音/视频通话、系统电话通话时不锁屏，感光黑屏正常
+ - 挂断后倒计时重新计算
+ .
+ 兼容 iOS 15-16 无根越狱（iPhone 14 Pro Max / iOS 16.0.2 实测）。
+Name: 10秒自动锁屏 QuickAutoLock
+Author: 吴爵爷
+
 Package: com.wujueye.quickautolock
 Architecture: iphoneos-arm64
 Version: 1.6.9
@@ -229,6 +429,31 @@ SHA1: bfd076746c2064ed55debd1baa922951eb3d66ef
 SHA256: 54044eec88c2814963ab3a9b9346e5ffdbcf4ba17f6d2867a81f64bbd335ea5a
 SHA512: 97e1c51d2fccb3fc6d935d4005d15b5d475e431cf22bda2b052c6a107e8447bf32fde27b9e972d7e02dd8d5285614177a78796243b280fbd078fbab5ca903f6f
 Description: 键盘增强自用修改版，无用请下载原作者版本
+Name: KeyboardTools
+Author: Axs <qiaozhani000@163.com>
+Icon: https://axs66.github.io/pro/icon/keyboardtools.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/keyboardtools/js.json
+
+Package: com.axs.keyboardtools
+Architecture: iphoneos-arm64
+Version: 5.2.0-224
+Section: Axs-Tweaks
+Maintainer: Axs <qiaozhani000@163.com>
+Installed-Size: 1448
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.axs.colorfulkeyboard
+Filename: debs/com.axs.keyboardtools_5.2.0-224_iphoneos-arm64.deb
+Size: 324066
+MD5sum: dfa0db1dd167dd7b4b333adc9d8cf4ea
+SHA1: fa3d822d127de31b4c9bdf0317b9a3a28ba12c77
+SHA256: a8be079707468b403c980d2a5c56a9c6dfcea992b4ef7bd2b14ebfa53029f624
+SHA512: ed414b336a157cb943dd491bf5631c7d6c85fc45d2c6c093cdba1c0913f8be6ce2fd6f1a9270be16b03e0be6398b33f0e442f9f91cab78aa8aaffb860a0889f8
+Description: 键盘文本编辑工具栏（可置于键盘上方或键盘下方，复制/粘贴/剪切/撤销/全选等快捷操作）+ 炫彩键盘（点击光效、键盘背景配色、候选词变色）。
+ * 1. 工具栏动作：全选、复制、粘贴、剪贴板、剪切、撤销、清空、光标左移、光标右移、换行、收起键盘
+ * 2. 工具栏位置：键盘上方或键盘下方
+ * 3. 每个按钮的点击与四个滑动方向可各自绑定动作，动作显示名可自定义，改动立即生效、无需注销
+ * 4. 键盘外观：点击光效、候选词变色；键盘背景色分浅色/深色设置，点行用系统取色器选色（可调透明度）
+ * 5. 剪贴板需要安装 Clipboard 插件，才能调出面板
 Name: KeyboardTools
 Author: Axs <qiaozhani000@163.com>
 Icon: https://axs66.github.io/pro/icon/keyboardtools.png
