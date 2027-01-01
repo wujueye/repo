@@ -525,6 +525,28 @@ SileoDepiction: https://axs66.github.io/pro/sileodepiction/ios16dao/js.json
 
 Package: theone.theme
 Architecture: iphoneos-arm64
+Version: 0.6.13+motion27.4
+Section: Tweaks
+Maintainer: Theone
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/theone.theme_0.6.13_motion27.4_iphoneos-arm64.deb
+Size: 110592
+MD5sum: 304308f67daf36ae5b5e371d487357bc
+SHA1: 5d6cfcbd433793130a01e60590f39d802c41d4ad
+SHA256: 1cb2098202bb71ee02115bd3f84884f2da5b46f31c42200a0aa040f65001b318
+SHA512: 4a0ee0e215b7d23292c2ab8122355f99aee38fc4da81d6a295a81b22a0f74cf215de99d909f03382e86c1149d02dd0320787c0b262e5f21f8230313d66490dfd
+Description: Original SpringBoard icon accents and optional per-app PNG overlays.
+ 0.6.13 日历图标背景透明：去掉白色填充，只留星期和日期文字。含 0.6.12 及此前全部优化。
+ 0.6.12 修复日历图标方形：生成的日历图强制圆角裁剪，其他图标样式不变。
+ 0.6.11 性能优化：放大图标图片缓存（解码缓存 33 个改 1024 个，渲染缓存 300 个/20MB 改 2000 个/128MB），滑屏不再反复淘汰、重新解码和渲染图标。
+ 0.6.9 性能优化：文件夹图标 layout 时不再反复重画替换图。
+ 0.6.8 性能优化：替换图标直接绑定到图标本身，不再叠覆盖图层。
+ 0.6.7 性能优化：图标 layout 时不再重复跑整套替换流程；覆盖层去掉重复圆角遮罩。
+Name: Theone主题
+Author: Theone
+
+Package: theone.theme
+Architecture: iphoneos-arm64
 Version: 0.6.6+motion27.4
 Section: Tweaks
 Maintainer: Theone

@@ -9,8 +9,8 @@ Description: 吴爵爷
 Support: https://wujueye.github.io/repo/
 Icon: https://wujueye.github.io/repo/CydiaIcon.png
 MD5Sum:
- 58910d7a3947bbd2fb524183121e1d61  30488 Packages
- ad3d765d671e707e98f19fb0627657a7  10304 Packages.gz
+ d55378ffdf84251e24027e2581981148  31853 Packages
+ 01fd5c069a9b3ddc71e23b5f0a0ab522  10913 Packages.gz
 SHA256:
- 1037c18ba1ccca92c6453db819c19ba927c1590e2a16ea48f8e7c0104d8cd725  30488 Packages
- c5d3191563ecb834916264f611dfee76cc1ee10c2edc0136fcde653d8f6e562f  10304 Packages.gz
+ fcb5da07036f32e8cb3fed8d3a148951981b8577483f960a1186e14e2a4420ba  31853 Packages
+ d4bad2b1e9b85c9ecfe3df96a13362b1997394089b8c1c38cd309a69d5e79f2c  10913 Packages.gz
