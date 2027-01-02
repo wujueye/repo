@@ -19,6 +19,35 @@ Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/apptools/js.j
 
 Package: com.wujueye.ccvideobg
 Architecture: iphoneos-arm64
+Version: 2.2.11
+Section: Tweaks
+Maintainer: 吴爵爷
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.iosdump.customccbg
+Replaces: com.iosdump.customccbg
+Filename: debs/CCVideoBG_2.2.11_iphoneos-arm64.deb
+Size: 181594
+MD5sum: adafd3bad66587260da7dde0f7dbd5b7
+SHA1: 8049d8bd38aba759acd00f427444086a5354853c
+SHA256: 20d3c59a8d6b31fd8527a6816db281971ccb7aebf4dac58ee3c6d7f8ee0892f5
+SHA512: 70cec85af7b086cc1e36bdc2d4a2b68a74f0451910f694fb7781d5c5ce0450a908381c41463169d41e183da48e7342e0a4e7ebc2c67c700bd1c43ee5b210d88b
+Description: 控制中心模块图片或视频
+ 给控制中心各模块和背景换上自己的图片或视频：亮度、音量、连接、方向锁定、屏幕镜像、屏幕录制、播放控制及「更多选项」里的 8 个第三方模块，加上自研「控制中心背景」，各自开关、单独透明度、从文件选择、选择图片或视频、清除；无自定义媒体时不显示恢复原样，选后实时生效、无需注销。
+ .
+ 更新日志 2.2.11：修复连接、音量等模块视频上面盖系统磨砂层发糊，模块显示图片/视频时藏掉磨砂层、关掉自动恢复，真机确认后定稿，关闭诊断日志
+ 2.2.8：
+ - 正式版：选择视频自动压缩（默认开，普通模块最高 720p、控制中心背景最高 1080p，已够小自动跳过，压缩失败自动用原文件）+「压缩已选的全部视频」一键压缩旧视频，真机确认压缩成功且控制中心正常播放后定稿，关闭诊断日志
+ - 2.2.4 耗电优化：控制中心关闭/熄屏时暂停所有模块视频并停止扫描，打开后自动恢复；设置与选图结果短时缓存减少读文件，视频已在播不再重复启动，功能效果不变
+ - 2.2.3 滑杆改自绘：各模块子页透明度滑杆自绘轨道/填充/滑块/数值/−+胶囊，拖动跟手、−/+每次±0.01带动画，切后台回来动画不丢，其他功能不变
+ - 2.2.2 新增「关于」独立页面，软件源可点击跳转浏览器
+ - 2.2.0 正式版关闭诊断日志；2.1.0 新增「播放控制」模块；2.0.0 控制中心背景自研重做
+ .
+ 兼容：仅 iPhone 14 Pro Max / iOS 16.0.2 / Dopamine 无根实测；理论 iOS 15–16 无根 arm64e，iOS 17+ 未测、有根不支持。
+Name: CCVideoBG
+Author: 吴爵爷
+
+Package: com.wujueye.ccvideobg
+Architecture: iphoneos-arm64
 Version: 2.2.3
 Section: Tweaks
 Maintainer: 吴爵爷
