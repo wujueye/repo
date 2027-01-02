@@ -523,6 +523,24 @@ Author: Axs
 Icon: https://axs66.github.io/pro/icon/dynamicnotland.png
 SileoDepiction: https://axs66.github.io/pro/sileodepiction/ios16dao/js.json
 
+Package: org.coolstar.sileo
+Architecture: iphoneos-arm64
+Version: 2.5.1-17
+Section: Packaging
+Maintainer: wwg151 <wwg151@users.noreply.github.com>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/org.coolstar.sileo_2.5.1-17_iphoneos-arm64.deb
+Size: 3470236
+MD5sum: 8dc661fefea479a77633eb957bf67bb1
+SHA1: 837336da830c6107eea00c171a7fa9d916fa8ace
+SHA256: 1b9fc6ea68e610a4c8bec1f8484214e8c2b596cdb9211d58ef476d5a7603a0cb
+SHA512: 9734395791737f42d9d4db0350de92f642c04bc25dafc85ecb375fb85be80e2aaf86ecc7b44b5efce751e967fe4c68357abb4cc2e34ab8a348bfa4ca55f7df2e
+Description: A modern APT package manager frontend
+Name: Sileo
+Author: wwg151 <wwg151@users.noreply.github.com>
+Icon: https://getsileo.app/img/icon.png
+SileoDepiction: https://featuredpage.getsileo.app/depiction.json
+
 Package: theone.theme
 Architecture: iphoneos-arm64
 Version: 0.6.13+motion27.4
